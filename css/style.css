@@ -1,0 +1,953 @@
+/* Lin’s Fish & Chips — Heritage Red & Navy
+   Shared stylesheet for all website pages. */
+
+/* 01 — Design tokens and base */
+
+:root {
+    --brand-red: #AD2025;
+    --navy: #102C42;
+    --gold: #D4B477;
+    --cream: #F8F5EF;
+    --white: #FFFFFF;
+    --charcoal: #333333;
+    --primary: var(--navy);
+    --secondary: var(--gold);
+    --accent: var(--brand-red);
+    --background: var(--cream);
+    --text: var(--charcoal);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3 {
+    color: var(--navy);
+    line-height: 1.2;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+a:focus-visible {
+    outline: 3px solid #B67D27;
+    outline-offset: 4px;
+}
+
+address {
+    font-style: normal;
+}
+
+/* 02 — Header and navigation */
+
+header {
+    text-align: center;
+    background: var(--white);
+    padding-top: 28px;
+}
+
+header h1 {
+    margin: 0 12px;
+    color: var(--brand-red);
+    text-transform: uppercase;
+    font-size: clamp(1.7rem, 5vw, 3rem);
+    letter-spacing: .035em;
+}
+
+.brand-location {
+    margin: 6px 0;
+    text-transform: uppercase;
+    letter-spacing: .15em;
+    color: var(--navy);
+    font-size: .8rem;
+}
+
+.header-phone {
+    display: inline-block;
+    color: var(--navy);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 28px;
+    background: var(--navy);
+    padding: 14px;
+    margin-top: 22px;
+}
+
+header nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 3px 0;
+    border-bottom: 2px solid transparent;
+}
+
+header nav a:hover, header nav a[aria-current="page"] {
+    color: var(--gold);
+    border-color: var(--gold);
+}
+
+/* 03 — Shared layout and buttons */
+
+a {
+    color: var(--brand-red);
+}
+
+.eyebrow {
+    color: var(--brand-red);
+    text-transform: uppercase;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.heritage-divider {
+    color: var(--brand-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.heritage-divider::before, .heritage-divider::after {
+    content: "";
+    width: 65px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--brand-red);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 24px;
+    border: 2px solid var(--brand-red);
+    border-radius: 6px;
+    text-align: center;
+}
+
+.button:hover {
+    background: #86191D;
+    border-color: #86191D;
+}
+
+.button-outline {
+    background: transparent;
+    border-color: var(--navy);
+    color: var(--navy);
+}
+
+.button-outline:hover {
+    background: var(--navy);
+    color: var(--white);
+    border-color: var(--navy);
+}
+
+.content-width, .menu-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 24px;
+}
+
+.information {
+    background: var(--cream);
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.text-link {
+    color: var(--brand-red);
+    font-weight: 700;
+}
+
+/* 04 — Hero and shop logo */
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: var(--cream);
+    color: var(--navy);
+}
+
+.hero h2 {
+    font-size: clamp(2.4rem, 6vw, 4.6rem);
+    margin: 16px 0;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.hero-content h2 {
+    color: var(--navy);
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 15px 0 20px;
+}
+
+.hero-content p {
+    line-height: 1.7;
+}
+
+.hero-eyebrow {
+    color: var(--brand-red);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.hero-button-outline {
+    background-color: transparent;
+    color: var(--navy);
+    border: 2px solid var(--navy);
+}
+
+.hero-button-outline:hover {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+.hero p:not(.eyebrow):not(.hero-eyebrow):not(.status-message):not(.holiday-notice) {
+    font-size: 1.2rem;
+    color: var(--navy);
+}
+
+/* 05 — Live opening status */
+
+.opening-status {
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    background: #eee;
+}
+
+.status-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.status-title {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.status-message {
+    margin: 4px 0 0;
+    font-size: 14px;
+}
+
+.status-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #888;
+}
+
+.opening-status.is-open {
+    background: #e8f5e9;
+    border-color: #a5d6a7;
+    color: #1b5e20;
+}
+
+.is-open .status-dot {
+    background: #2e7d32;
+}
+
+.opening-status.is-closed {
+    background: #ffebee;
+    border-color: #ef9a9a;
+    color: #b71c1c;
+}
+
+.is-closed .status-dot {
+    background: #c62828;
+}
+
+.opening-status .holiday-notice {
+    border-top: 1px solid currentColor;
+    margin: 10px 0 0;
+    padding-top: 10px;
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+.opening-status .holiday-notice[hidden] {
+    display: none;
+}
+
+/* 06 — Story and heritage */
+
+.story p {
+    max-width: 760px;
+    margin: 16px auto;
+}
+
+.story h2 {
+    margin: 8px 0 20px;
+}
+
+.favourites {
+    padding-top: 42px;
+    padding-bottom: 48px;
+}
+
+.favourites > h2 {
+    text-align: center;
+}
+
+.favourites-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.favourite {
+    display: block;
+    background: var(--white);
+    border-top: 4px solid var(--brand-red);
+    border-radius: 8px;
+    padding: 24px;
+    color: var(--text);
+    text-decoration: none;
+    box-shadow: 0 3px 12px #102c4210;
+}
+
+.favourite:hover {
+    box-shadow: 0 4px 18px #102c4225;
+}
+
+.favourite h3 {
+    font-family: Georgia, serif;
+    font-size: 1.6rem;
+}
+
+/* 07 — Customer reviews */
+
+.reviews-section {
+    background-color: var(--cream);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.reviews-eyebrow {
+    color: var(--brand-red);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.reviews-section h2 {
+    color: var(--navy);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.reviews-section h3 {
+    color: var(--navy);
+    margin: 20px 0;
+}
+
+.reviews-divider {
+    width: 80px;
+    height: 2px;
+    background-color: var(--gold);
+    margin: 20px auto;
+}
+
+.reviews-section p {
+    max-width: 650px;
+    margin: 12px auto;
+    line-height: 1.7;
+}
+
+.review-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.review-button-outline {
+    background-color: var(--navy);
+    color: var(--white);
+    border: 2px solid var(--navy);
+}
+
+.review-button-outline:hover {
+    background-color: #1E4968;
+    color: var(--white);
+    border-color: #1E4968;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--white);
+    border: 1px solid #e5e0d8;
+    border-top: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.review-card h3 {
+    color: var(--navy);
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.review-card p {
+    color: var(--charcoal);
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.review-card .button {
+    margin-top: auto;
+}
+
+.google-card {
+    border-top-color: var(--brand-red);
+}
+
+.nextdoor-card {
+    border-top-color: var(--navy);
+}
+
+.reviews-footer {
+    color: var(--navy);
+    font-style: italic;
+    font-weight: 500;
+}
+
+.review-logo {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+}
+
+/* 08 — Menu and contact cards */
+
+.menu-intro {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.menu-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.menu-navigation a {
+    background: var(--navy);
+    color: var(--white);
+    padding: 9px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.menu-navigation a:hover {
+    background: var(--brand-red);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.menu-category {
+    background: var(--white);
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #102c4210;
+    scroll-margin-top: 20px;
+    min-width: 0;
+}
+
+.menu-category h2 {
+    margin-top: 0;
+    font-size: 1.65rem;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e8e4df;
+}
+
+.menu-item:last-child {
+    border-bottom: 0;
+}
+
+.price {
+    font-weight: 700;
+    color: var(--navy);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+#opening-hours .menu-item span {
+    text-align: right;
+}
+
+.telephone-orders {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.menu-category a[href^="mailto:"] {
+    overflow-wrap: anywhere;
+}
+
+/* 09 — Allergen information */
+
+.allergen-information {
+    background: #eee5d4;
+    border-radius: 10px;
+    padding: 24px;
+    margin-top: 30px;
+}
+
+.allergen-information h2 {
+    font-size: 1.4rem;
+    margin-top: 0;
+}
+
+.allergen-page {
+    max-width: 900px;
+    margin: auto;
+    padding: 24px 16px;
+    color: var(--charcoal);
+    background: var(--cream);
+}
+
+.allergen-page h2 {
+    color: var(--navy);
+    text-align: center;
+}
+
+.allergen-page .intro {
+    text-align: center;
+}
+
+.allergen-draft {
+    background: var(--white);
+    border: 2px solid var(--brand-red);
+    border-radius: 8px;
+    padding: 18px;
+    margin: 20px 0;
+}
+
+.allergen-page details {
+    background: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    margin: 14px 0;
+    overflow: hidden;
+}
+
+.allergen-page summary {
+    background: var(--navy);
+    color: var(--white);
+    padding: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.allergen-page summary:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: -4px;
+}
+
+.allergen-page dl {
+    margin: 0;
+    padding: 0 16px;
+}
+
+.allergen-page dt {
+    font-weight: 700;
+    color: var(--navy);
+    padding-top: 14px;
+}
+
+.allergen-page dd {
+    margin: 4px 0 0;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e5e0d8;
+}
+
+.allergen-page dd:last-child {
+    border: 0;
+}
+
+.allergen-check {
+    display: block;
+    color: var(--brand-red);
+    font-size: .9rem;
+}
+
+.allergen-page .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 24px 0;
+}
+
+.allergen-legend,.allergen-marks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.allergen-legend {
+    justify-content: center;
+    background: var(--white);
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.allergen-icon {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #e5e0d8;
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-size: .85rem;
+    background: var(--white);
+    max-width: 100%;
+}
+
+.allergen-icon img {
+    object-fit: contain;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+
+.allergen-legend .allergen-icon {
+    flex-direction: column;
+    width: 105px;
+    text-align: center;
+}
+
+.allergen-page dd p {
+    margin: 6px 0;
+}
+
+.allergen-warning, .allergen-notice {
+    background: var(--white);
+    border: 1px solid var(--gold);
+    border-left: 5px solid var(--brand-red);
+    border-radius: 10px;
+    padding: 24px;
+    margin: 24px auto;
+    max-width: 1000px;
+}
+
+.allergen-notice {
+    text-align: center;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: var(--white);
+    border-radius: 8px;
+}
+
+.allergen-warning h2, .allergen-notice h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.allergen-warning p, .allergen-notice p {
+    margin: 12px 0;
+}
+
+.allergen-important, .draft-note {
+    color: var(--brand-red);
+    font-weight: 600;
+}
+
+.draft-note {
+    font-size: .9rem;
+}
+
+.allergen-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.button.allergen-phone {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+.button.allergen-phone:hover {
+    background: #1e4968;
+    border-color: #1e4968;
+}
+
+.allergen-notice h2 {
+    color: var(--navy);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.allergen-notice p {
+    color: var(--charcoal);
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+.allergen-phone {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+.allergen-phone:hover {
+    background-color: #1E4968;
+    color: var(--white);
+}
+
+/* 10 — Visit section and footer */
+
+.visit {
+    background: var(--navy);
+    color: var(--white);
+    border-top: 5px solid var(--brand-red);
+    padding: 36px 20px;
+    text-align: center;
+}
+
+.visit h2, .visit h3, .visit a {
+    color: var(--gold);
+}
+
+.visit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding-top: 0;
+}
+
+footer {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 22px;
+    border-top: 1px solid #ffffff30;
+    font-size: .9rem;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* 11 — Responsive layouts and accessibility */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-image {
+        order: -1;
+    }
+
+    .hero-image img {
+        max-width: 320px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .favourites-grid, .menu-grid, .visit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .opening-status {
+        margin: 16px;
+        max-width: none;
+    }
+
+    header nav {
+        gap: 8px 18px;
+    }
+
+    .menu-container, .content-width {
+        padding: 16px;
+    }
+
+    .menu-category {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .allergen-warning, .allergen-notice {
+        padding: 18px;
+    }
+
+    .allergen-buttons {
+        flex-direction: column;
+    }
+
+    .allergen-page .allergen-icon {
+        overflow-wrap: anywhere;
+    }
+
+    .reviews-section {
+        padding: 40px 20px;
+    }
+
+    .reviews-section h2 {
+        font-size: 26px;
+    }
+
+    .review-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .review-card {
+        padding: 25px 20px;
+    }
+
+    .review-card .button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .allergen-notice {
+        padding: 20px 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .review-card {
+        transition: none;
+    }
+
+    .review-card:hover {
+        transform: none;
+    }
+}
