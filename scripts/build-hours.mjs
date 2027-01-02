@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -75,8 +76,17 @@ outputs.set('js/opening-hours.js', `// Generated from data/opening-hours.json by
 const openingHours = ${JSON.stringify(weekly)};
 const specialHours = ${JSON.stringify(overrides)};
 `);
+// Refresh cached assets when the schedule, status logic or display changes.
+const version = createHash('sha256')
+  .update(outputs.get('js/opening-hours.js'))
+  .update(read('js/script.js'))
+  .update(read('css/style.css'))
+  .digest('hex').slice(0, 12);
 for (const page of ['index.html', 'contact.html', 'menu.html']) {
-  const html = read(page);
+  const html = read(page).replace(
+    /"(js\/opening-hours\.js|js\/script\.js|css\/style\.css)(?:\?v=[a-f0-9]+)?"/g,
+    `"$1?v=${version}"`
+  );
   const marker = /<!-- weekly hours -->[\s\S]*?<!-- end weekly hours -->/;
   assert(marker.test(html), 'Missing weekly hours markers in ' + page);
   const content = page === 'menu.html' ? '\n' + menu + '\n' : summary(page === 'contact.html');
