@@ -6,6 +6,7 @@
     <meta name="description" content="Lin's Fish &amp; Chips, a family-run takeaway in New Milton since 2003. View our menu, opening hours and contact details.">
     <title>Lin's Fish &amp; Chips | New Milton</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/opening-hours.js" defer></script>
     <script src="js/script.js" defer></script>
 </head>
  <body>
@@ -50,13 +51,11 @@
       Call 01425 614020
      </a>
     </div>
-    <!-- <p class="draft-note">
-     Internal preview: the linked allergen records are awaiting verification. Do not publish this link until the records are verified.
-    </p> -->
    </section>
+   <!-- Generated from data/menu.json by scripts/build-menu.mjs -->
    <nav aria-label="Menu categories" class="menu-navigation">
     <a href="#fish">
-     Fish
+     Fish &amp; Seafood
     </a>
     <a href="#chips">
      Chips
@@ -71,16 +70,24 @@
      Burgers
     </a>
     <a href="#extras">
-     Other
+     Sides &amp; Extras
+    </a>
+    <a href="#pickles">
+     Pickles
+    </a>
+    <a href="#drinks">
+     Drinks
+    </a>
+    <a href="#sauces">
+     Sauces
     </a>
    </nav>
    <div class="menu-grid">
-    <!-- Fish -->
     <section class="menu-category" id="fish">
      <h2>
-      Fish
+      Fish &amp; Seafood
      </h2>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0001">
       <span>
        Medium Cod
       </span>
@@ -88,7 +95,7 @@
        £8.10
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0002">
       <span>
        Large Cod
       </span>
@@ -96,7 +103,7 @@
        £10.10
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0003">
       <span>
        Medium Haddock
       </span>
@@ -104,7 +111,7 @@
        £8.10
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0004">
       <span>
        Large Haddock
       </span>
@@ -112,7 +119,7 @@
        £10.10
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0005">
       <span>
        Plaice
       </span>
@@ -120,7 +127,7 @@
        £8.10
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0006">
       <span>
        Rock Eel
       </span>
@@ -128,7 +135,7 @@
        £8.10
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0007">
       <span>
        Scampi (10 pieces)
       </span>
@@ -137,12 +144,11 @@
       </span>
      </div>
     </section>
-    <!-- Chips -->
     <section class="menu-category" id="chips">
      <h2>
       Chips
      </h2>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0008">
       <span>
        Small Chips
       </span>
@@ -150,7 +156,7 @@
        £3.10
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0009">
       <span>
        Medium Chips
       </span>
@@ -158,7 +164,7 @@
        £3.80
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0010">
       <span>
        Large Chips
       </span>
@@ -166,7 +172,7 @@
        £4.40
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0011">
       <span>
        Cone of Chips
       </span>
@@ -174,7 +180,7 @@
        £2.60
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0012">
       <span>
        Chips Butty
       </span>
@@ -183,12 +189,11 @@
       </span>
      </div>
     </section>
-    <!-- Sausages -->
     <section class="menu-category" id="sausages">
      <h2>
       Sausages
      </h2>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0013">
       <span>
        Jumbo Sausage
       </span>
@@ -196,7 +201,7 @@
        £2.60
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0014">
       <span>
        Jumbo Batter Sausage
       </span>
@@ -204,7 +209,7 @@
        £2.60
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0015">
       <span>
        Saveloy
       </span>
@@ -213,12 +218,11 @@
       </span>
      </div>
     </section>
-    <!-- Pies -->
     <section class="menu-category" id="pies">
      <h2>
       Pies
      </h2>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0016">
       <span>
        Steak &amp; Kidney Pie
       </span>
@@ -226,7 +230,7 @@
        £4.20
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0017">
       <span>
        Chicken &amp; Mushrooms Pie
       </span>
@@ -234,7 +238,7 @@
        £4.20
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0018">
       <span>
        Beef &amp; Onion Pie
       </span>
@@ -243,12 +247,11 @@
       </span>
      </div>
     </section>
-    <!-- Burgers -->
     <section class="menu-category" id="burgers">
      <h2>
       Burgers
      </h2>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0019">
       <span>
        ¼ lb Burger
       </span>
@@ -256,7 +259,7 @@
        £4.20
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0020">
       <span>
        ¼ lb Cheese Burger
       </span>
@@ -264,7 +267,7 @@
        £4.40
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0021">
       <span>
        ½ lb Burger
       </span>
@@ -272,7 +275,7 @@
        £5.40
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0022">
       <span>
        ½ lb Cheese Burger
       </span>
@@ -280,7 +283,7 @@
        £5.60
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0023">
       <span>
        Chicken Burger
       </span>
@@ -288,7 +291,7 @@
        £4.80
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0024">
       <span>
        Veggie Burger
       </span>
@@ -296,21 +299,20 @@
        £4.50
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0025">
       <span>
-       Butter Burger
+       Batter Burger
       </span>
       <span class="price">
        £4.20
       </span>
      </div>
     </section>
-    <!-- Other -->
     <section class="menu-category" id="extras">
      <h2>
-      Other
+      Sides &amp; Extras
      </h2>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0026">
       <span>
        Pea Fritter
       </span>
@@ -318,7 +320,7 @@
        £2.00
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0027">
       <span>
        Mushy Peas
       </span>
@@ -326,7 +328,7 @@
        £2.00
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0028">
       <span>
        Fish Cake
       </span>
@@ -334,7 +336,7 @@
        £2.00
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0029">
       <span>
        Pineapple Fritter
       </span>
@@ -342,7 +344,7 @@
        £2.00
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0030">
       <span>
        Cod Roe
       </span>
@@ -350,7 +352,7 @@
        £2.00
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0031">
       <span>
        Cheese &amp; Onion Savouries
       </span>
@@ -358,7 +360,7 @@
        £2.00
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0032">
       <span>
        Chicken Nuggets (7 pieces)
       </span>
@@ -366,7 +368,15 @@
        £4.20
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0057">
+      <span>
+       Chicken Popcorn
+      </span>
+      <span class="price">
+       £3.70
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0033">
       <span>
        Onion Rings
       </span>
@@ -374,7 +384,7 @@
        £3.20
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0034">
       <span>
        Spam Fritter
       </span>
@@ -382,7 +392,7 @@
        £2.90
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0035">
       <span>
        Chicken Breast
       </span>
@@ -390,7 +400,7 @@
        £7.50
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0036">
       <span>
        Roll &amp; Butter
       </span>
@@ -398,15 +408,12 @@
        £0.90
       </span>
      </div>
-     <div class="menu-item">
-      <span>
-       Curry Sauce
-      </span>
-      <span class="price">
-       £2.70
-      </span>
-     </div>
-     <div class="menu-item">
+    </section>
+    <section class="menu-category" id="pickles">
+     <h2>
+      Pickles
+     </h2>
+     <div class="menu-item" data-product-id="prod-0038">
       <span>
        Pickled Gherkin
       </span>
@@ -414,7 +421,7 @@
        £0.70
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0039">
       <span>
        Pickled Egg
       </span>
@@ -422,7 +429,7 @@
        £0.80
       </span>
      </div>
-     <div class="menu-item">
+     <div class="menu-item" data-product-id="prod-0040">
       <span>
        Pickled Onion
       </span>
@@ -430,21 +437,153 @@
        £0.50
       </span>
      </div>
-     <div class="menu-item">
+    </section>
+    <section class="menu-category" id="drinks">
+     <h2>
+      Drinks
+     </h2>
+     <div class="menu-item" data-product-id="prod-0042">
       <span>
-       Cold Drink (Can)
+       Coke (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0043">
+      <span>
+       Diet Coke (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0044">
+      <span>
+       Apple Tango (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0045">
+      <span>
+       Orange Tango (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0046">
+      <span>
+       Rio Tropical (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0047">
+      <span>
+       Dr Pepper (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0048">
+      <span>
+       Vimto (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0049">
+      <span>
+       Sprite (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0050">
+      <span>
+       7UP (Can)
+      </span>
+      <span class="price">
+       £1.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0051">
+      <span>
+       Water (Bottle)
       </span>
       <span class="price">
        £1.40
       </span>
      </div>
     </section>
+    <section class="menu-category" id="sauces">
+     <h2>
+      Sauces
+     </h2>
+     <div class="menu-item" data-product-id="prod-0037">
+      <span>
+       Curry Sauce
+      </span>
+      <span class="price">
+       £2.70
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0052">
+      <span>
+       SqueezeMe Tomato Ketchup
+      </span>
+      <span class="price">
+       £0.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0053">
+      <span>
+       SqueezeMe Mayo
+      </span>
+      <span class="price">
+       £0.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0054">
+      <span>
+       SqueezeMe Tartare Sauce
+      </span>
+      <span class="price">
+       £0.40
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0055">
+      <span>
+       Vinegar (Bottle)
+      </span>
+      <span class="price">
+       £2.00
+      </span>
+     </div>
+     <div class="menu-item" data-product-id="prod-0056">
+      <span>
+       Ketchup (Bottle)
+      </span>
+      <span class="price">
+       £2.80
+      </span>
+     </div>
+    </section>
    </div>
+   <!-- End generated menu -->
    <!-- Opening hours -->
    <section class="menu-category" id="opening-hours" style="margin-top: 25px">
     <h2>
      Opening Hours
     </h2>
+<!-- weekly hours -->
     <div class="menu-item">
      <strong>
       Monday
@@ -511,7 +650,7 @@
       Closed
      </span>
     </div>
-   </section>
+<!-- end weekly hours -->   </section>
    <section class="telephone-orders">
     <h2>
      Telephone Orders

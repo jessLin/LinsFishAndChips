@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fish",
+    "name": "Fish & Seafood"
+  },
+  {
+    "id": "chips",
+    "name": "Chips"
+  },
+  {
+    "id": "sausages",
+    "name": "Sausages"
+  },
+  {
+    "id": "pies",
+    "name": "Pies"
+  },
+  {
+    "id": "burgers",
+    "name": "Burgers"
+  },
+  {
+    "id": "extras",
+    "name": "Sides & Extras"
+  },
+  {
+    "id": "pickles",
+    "name": "Pickles"
+  },
+  {
+    "id": "drinks",
+    "name": "Drinks"
+  },
+  {
+    "id": "sauces",
+    "name": "Sauces"
+  }
+]

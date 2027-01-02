@@ -36,20 +36,15 @@
    </nav>
   </header>
   <main class="allergen-page">
+   <div class="actions">
+    <a class="button" href="menu.html">← Back to Menu</a>
+   </div>
    <h2>
     Food Allergen Information
    </h2>
    <p class="intro">
     Please inform our staff of any food allergies or intolerances before ordering.
    </p>
-   <!-- <section class="allergen-draft">
-    <strong>
-     Internal draft — not for customer use or publication
-    </strong>
-    <p>
-     These entries reproduce marks from the supplied updated PDF dated 25 December 2026, not verified ingredient information. An unmarked allergen does not mean it is absent. Five regulated categories are not recorded: peanuts, nuts, sesame, lupin and molluscs. Check all 14 categories, ingredients and cross-contact before publishing.
-    </p>
-   </section> -->
    <section aria-labelledby="oil-heading" class="allergen-warning">
     <h2 id="oil-heading">
      Cooking Oil &amp; Allergen Cross-contact
@@ -57,7 +52,7 @@
     <p>
      We use
      <strong>
-      FryMax Palm Oil
+      Frymax Palm Oil
      </strong>
      for frying. The oil itself has no declared allergens.
     </p>
@@ -87,6 +82,7 @@
    <h2>
     Guide to the 14 allergens
    </h2>
+   <!-- Generated allergen profiles -->
    <div class="allergen-legend">
     <span class="allergen-icon">
      <img alt="" height="48" src="images/allergens/allergen-1.png" width="48"/>
@@ -173,12 +169,9 @@
      </span>
     </span>
    </div>
-   <!-- <p>
-    Icons reproduced from the supplied allergen illustration. Only checked cells from the updated allergen record are shown below; missing icons do not establish absence.
-   </p> -->
-   <details>
+   <details id="fish">
     <summary>
-     Fish
+     Fish &amp; Seafood
     </summary>
     <dl>
      <dt>
@@ -202,15 +195,15 @@
         </span>
        </span>
        <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
-        <span>
-         Soya
-        </span>
-       </span>
-       <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-5.png" width="48"/>
         <span>
          Fish
+        </span>
+       </span>
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
+        <span>
+         Soya
         </span>
        </span>
       </div>
@@ -236,15 +229,15 @@
         </span>
        </span>
        <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
-        <span>
-         Soya
-        </span>
-       </span>
-       <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-5.png" width="48"/>
         <span>
          Fish
+        </span>
+       </span>
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
+        <span>
+         Soya
         </span>
        </span>
       </div>
@@ -270,15 +263,15 @@
         </span>
        </span>
        <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
-        <span>
-         Soya
-        </span>
-       </span>
-       <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-5.png" width="48"/>
         <span>
          Fish
+        </span>
+       </span>
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
+        <span>
+         Soya
         </span>
        </span>
       </div>
@@ -304,15 +297,15 @@
         </span>
        </span>
        <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
-        <span>
-         Soya
-        </span>
-       </span>
-       <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-5.png" width="48"/>
         <span>
          Fish
+        </span>
+       </span>
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
+        <span>
+         Soya
         </span>
        </span>
       </div>
@@ -341,7 +334,7 @@
      </dd>
     </dl>
    </details>
-   <details>
+   <details id="chips">
     <summary>
      Chips
     </summary>
@@ -375,11 +368,19 @@
      </dd>
     </dl>
    </details>
-   <details>
+   <details id="sausages">
     <summary>
      Sausages
     </summary>
     <dl>
+     <dt>
+      Jumbo Plain Sausage
+     </dt>
+     <dd>
+      <p>
+       No marks recorded — not an allergen-free claim.
+      </p>
+     </dd>
      <dt>
       Jumbo Battered Sausage
      </dt>
@@ -407,14 +408,6 @@
         </span>
        </span>
       </div>
-     </dd>
-     <dt>
-      Jumbo Plain Sausage
-     </dt>
-     <dd>
-      <p>
-       No marks recorded — not an allergen-free claim.
-      </p>
      </dd>
      <dt>
       Saveloy
@@ -446,7 +439,7 @@
      </dd>
     </dl>
    </details>
-   <details>
+   <details id="pies">
     <summary>
      Pies
     </summary>
@@ -482,6 +475,12 @@
       </p>
       <div class="allergen-marks">
        <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-1.png" width="48"/>
+        <span>
+         Celery
+        </span>
+       </span>
+       <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
         <span>
          Cereals containing gluten
@@ -493,13 +492,6 @@
          Soya
         </span>
        </span>
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-1.png" width="48"/>
-        <span>
-         Celery
-        </span>
-       </span>
-  
       </div>
      </dd>
      <dt>
@@ -510,7 +502,13 @@
        Recorded marks:
       </p>
       <div class="allergen-marks">
-        <span class="allergen-icon">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-1.png" width="48"/>
+        <span>
+         Celery
+        </span>
+       </span>
+       <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
         <span>
          Cereals containing gluten
@@ -523,12 +521,6 @@
         </span>
        </span>
        <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-1.png" width="48"/>
-        <span>
-         Celery
-        </span>
-       </span>
-        <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
         <span>
          Soya
@@ -538,43 +530,11 @@
      </dd>
     </dl>
    </details>
-   <details>
+   <details id="burgers">
     <summary>
      Burgers
     </summary>
     <dl>
-     <dt>
-      Veggie Burger
-     </dt>
-     <dd>
-      <p>
-       Recorded marks:
-      </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
-        <span>
-         Cereals containing gluten
-        </span>
-       </span>
-      </div>
-     </dd>
-     <dt>
-      Chicken Burger
-     </dt>
-     <dd>
-      <p>
-       Recorded marks:
-      </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
-        <span>
-         Cereals containing gluten
-        </span>
-       </span>
-      </div>
-     </dd>
      <dt>
       ¼lb Burger
      </dt>
@@ -652,6 +612,38 @@
       </div>
      </dd>
      <dt>
+      Chicken Burger
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>
+      Veggie Burger
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>
       Batter Burger
      </dt>
      <dd>
@@ -681,164 +673,29 @@
      </dd>
     </dl>
    </details>
-   <details>
+   <details id="extras">
     <summary>
-     Pickles
+     Sides &amp; Extras
     </summary>
     <dl>
      <dt>
-      Pickled Egg
+      Pea fritter
      </dt>
      <dd>
       <p>
        Recorded marks:
       </p>
       <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
+        </span>
+       </span>
        <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-4.png" width="48"/>
         <span>
          Eggs
-        </span>
-       </span>
-      </div>
-     </dd>
-     <dt>
-      Pickled Gherkin
-     </dt>
-     <dd>
-      <p>
-       No marks recorded — not an allergen-free claim.
-      </p>
-     </dd>
-     <dt>
-      Pickled Onion
-     </dt>
-     <dd>
-      <p>
-       Recorded marks:
-      </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-14.png" width="48"/>
-        <span>
-         Sulphur dioxide / sulphites
-        </span>
-       </span>
-      </div>
-     </dd>
-    </dl>
-   </details>
-   <details>
-    <summary>
-     Sides &amp; Other Items
-    </summary>
-    <dl>
-     <dt>
-      Curry sauce
-     </dt>
-     <dd>
-      <p>
-       Recorded marks:
-      </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
-        <span>
-         Cereals containing gluten
-        </span>
-       </span>
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-9.png" width="48"/>
-        <span>
-         Mustard
-        </span>
-       </span>
-      </div>
-     </dd>
-     <dt>
-      Cheese &amp; Onion Savourie
-     </dt>
-     <dd>
-      <p>
-       Recorded marks:
-      </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
-        <span>
-         Cereals containing gluten
-        </span>
-       </span>
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-7.png" width="48"/>
-        <span>
-         Milk
-        </span>
-       </span>
-      </div>
-     </dd>
-     <dt>
-      Chicken Breast
-     </dt>
-     <dd>
-      <p>
-       No marks recorded — not an allergen-free claim.
-      </p>
-     </dd>
-     <dt>
-      Chicken Nuggets
-     </dt>
-     <dd>
-      <p>
-       Recorded marks:
-      </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
-        <span>
-         Cereals containing gluten
-        </span>
-       </span>
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-1.png" width="48"/>
-        <span>
-         Celery
-        </span>
-       </span>
-      </div>
-     </dd>
-     <dt>
-      Cod Roe
-     </dt>
-     <dd>
-      <p>
-       Recorded marks:
-      </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
-        <span>
-         Cereals containing gluten
-        </span>
-       </span>
-        <!-- <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-4.png" width="48"/>
-        <span>
-         Eggs
-        </span>
-       </span> -->
-
-        <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-4.png" width="48"/>
-        <span>
-         Eggs
-        </span>
-       </span> 
-
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-5.png" width="48"/>
-        <span>
-         Fish
         </span>
        </span>
        <span class="allergen-icon">
@@ -847,8 +704,15 @@
          Soya
         </span>
        </span>
-       
       </div>
+     </dd>
+     <dt>
+      Mushy peas
+     </dt>
+     <dd>
+      <p>
+       No marks recorded — not an allergen-free claim.
+      </p>
      </dd>
      <dt>
       Fish cake
@@ -885,15 +749,7 @@
       </div>
      </dd>
      <dt>
-      Mushy peas
-     </dt>
-     <dd>
-      <p>
-       No marks recorded — not an allergen-free claim.
-      </p>
-     </dd>
-     <dt>
-      Pea fritter
+      Pineapple fritter
      </dt>
      <dd>
       <p>
@@ -921,7 +777,7 @@
       </div>
      </dd>
      <dt>
-      Pineapple fritter
+      Cod Roe
      </dt>
      <dd>
       <p>
@@ -941,9 +797,91 @@
         </span>
        </span>
        <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-5.png" width="48"/>
+        <span>
+         Fish
+        </span>
+       </span>
+       <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-13.png" width="48"/>
         <span>
          Soya
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>
+      Cheese &amp; Onion Savourie
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
+        </span>
+       </span>
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-7.png" width="48"/>
+        <span>
+         Milk
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>
+      Chicken Nuggets
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-1.png" width="48"/>
+        <span>
+         Celery
+        </span>
+       </span>
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>
+      Chicken Popcorn
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>
+      Onion Rings
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
         </span>
        </span>
       </div>
@@ -977,20 +915,12 @@
       </div>
      </dd>
      <dt>
-      Onion Rings
+      Chicken Breast
      </dt>
      <dd>
       <p>
-       Recorded marks:
+       No marks recorded — not an allergen-free claim.
       </p>
-      <div class="allergen-marks">
-       <span class="allergen-icon">
-        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
-        <span>
-         Cereals containing gluten
-        </span>
-       </span>
-      </div>
      </dd>
      <dt>
       Roll &amp; Butter
@@ -1006,28 +936,108 @@
          Cereals containing gluten
         </span>
        </span>
-      
-     </span>
        <span class="allergen-icon">
         <img alt="" height="48" src="images/allergens/allergen-7.png" width="48"/>
         <span>
          Milk
         </span>
        </span>
-       </div>
+      </div>
      </dd>
     </dl>
    </details>
-   <details>
+   <details id="pickles">
     <summary>
-     Cold Drink 
+     Pickles
     </summary>
     <dl>
+     <dt>
+      Pickled Gherkin
+     </dt>
      <dd>
-       check each product label.
+      <p>
+       No marks recorded — not an allergen-free claim.
+      </p>
+     </dd>
+     <dt>
+      Pickled Egg
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-4.png" width="48"/>
+        <span>
+         Eggs
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>
+      Pickled Onion
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-14.png" width="48"/>
+        <span>
+         Sulphur dioxide / sulphites
+        </span>
+       </span>
+      </div>
      </dd>
     </dl>
    </details>
+   <details id="drinks">
+    <summary>
+     Drinks
+    </summary>
+    <dl>
+     <dt hidden>Drinks</dt>
+     <dd>
+       Check each product label.
+     </dd>
+    </dl>
+   </details>
+   <details id="sauces">
+    <summary>
+     Sauces
+    </summary>
+    <dl>
+     <dt>
+      Curry sauce
+     </dt>
+     <dd>
+      <p>
+       Recorded marks:
+      </p>
+      <div class="allergen-marks">
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-2.png" width="48"/>
+        <span>
+         Cereals containing gluten
+        </span>
+       </span>
+       <span class="allergen-icon">
+        <img alt="" height="48" src="images/allergens/allergen-9.png" width="48"/>
+        <span>
+         Mustard
+        </span>
+       </span>
+      </div>
+     </dd>
+     <dt>SqueezeMe Sauces, Bottled Vinegar &amp; Ketchup</dt>
+     <dd>
+       Please ask staff to check the product label for allergens before ordering.
+     </dd>
+    </dl>
+   </details>
+   <!-- End allergen profiles -->
    <div class="actions">
     <a class="button" href="menu.html">
      Back to Menu

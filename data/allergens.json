@@ -1,0 +1,318 @@
+{
+  "legend": {
+    "1": "Celery",
+    "2": "Cereals containing gluten",
+    "3": "Crustaceans",
+    "4": "Eggs",
+    "5": "Fish",
+    "6": "Lupin",
+    "7": "Milk",
+    "8": "Molluscs",
+    "9": "Mustard",
+    "10": "Nuts",
+    "11": "Peanuts",
+    "12": "Sesame",
+    "13": "Soya",
+    "14": "Sulphur dioxide / sulphites"
+  },
+  "profiles": [
+    {
+      "id": "alg-001",
+      "name": "Cod",
+      "marks": [
+        2,
+        4,
+        5,
+        13
+      ]
+    },
+    {
+      "id": "alg-002",
+      "name": "Haddock",
+      "marks": [
+        2,
+        4,
+        5,
+        13
+      ]
+    },
+    {
+      "id": "alg-003",
+      "name": "Plaice",
+      "marks": [
+        2,
+        4,
+        5,
+        13
+      ]
+    },
+    {
+      "id": "alg-004",
+      "name": "Rock Eel",
+      "marks": [
+        2,
+        4,
+        5,
+        13
+      ]
+    },
+    {
+      "id": "alg-005",
+      "name": "Scampi",
+      "marks": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "alg-006",
+      "name": "Chips",
+      "marks": [],
+      "note": "Cooked in shared frying oil: allergen cross-contact can occur."
+    },
+    {
+      "id": "alg-007",
+      "name": "Chip Butty",
+      "marks": [
+        2
+      ]
+    },
+    {
+      "id": "alg-008",
+      "name": "Jumbo Battered Sausage",
+      "marks": [
+        2,
+        4,
+        13
+      ]
+    },
+    {
+      "id": "alg-009",
+      "name": "Jumbo Plain Sausage",
+      "marks": []
+    },
+    {
+      "id": "alg-010",
+      "name": "Saveloy",
+      "marks": [
+        2,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "alg-011",
+      "name": "Steak & Kidney Pie",
+      "marks": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "alg-012",
+      "name": "Chicken and Mushroom Pie",
+      "marks": [
+        1,
+        2,
+        13
+      ]
+    },
+    {
+      "id": "alg-013",
+      "name": "Beef and Onion Pie",
+      "marks": [
+        1,
+        2,
+        7,
+        13
+      ]
+    },
+    {
+      "id": "alg-014",
+      "name": "Veggie Burger",
+      "marks": [
+        2
+      ]
+    },
+    {
+      "id": "alg-015",
+      "name": "Chicken Burger",
+      "marks": [
+        2
+      ]
+    },
+    {
+      "id": "alg-016",
+      "name": "¼lb Burger",
+      "marks": [
+        2
+      ]
+    },
+    {
+      "id": "alg-017",
+      "name": "¼lb Cheese Burger",
+      "marks": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "alg-018",
+      "name": "½lb Burger",
+      "marks": [
+        2
+      ]
+    },
+    {
+      "id": "alg-019",
+      "name": "½lb Cheese Burger",
+      "marks": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "alg-020",
+      "name": "Batter Burger",
+      "marks": [
+        2,
+        4,
+        13
+      ]
+    },
+    {
+      "id": "alg-021",
+      "name": "Pickled Egg",
+      "marks": [
+        4
+      ]
+    },
+    {
+      "id": "alg-022",
+      "name": "Pickled Gherkin",
+      "marks": []
+    },
+    {
+      "id": "alg-023",
+      "name": "Pickled Onion",
+      "marks": [
+        14
+      ]
+    },
+    {
+      "id": "alg-024",
+      "name": "Curry sauce",
+      "marks": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "alg-025",
+      "name": "Cheese & Onion Savourie",
+      "marks": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "alg-026",
+      "name": "Chicken Breast",
+      "marks": []
+    },
+    {
+      "id": "alg-027",
+      "name": "Chicken Nuggets",
+      "marks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "alg-028",
+      "name": "Cod Roe",
+      "marks": [
+        2,
+        4,
+        5,
+        13
+      ]
+    },
+    {
+      "id": "alg-029",
+      "name": "Fish cake",
+      "marks": [
+        2,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "alg-030",
+      "name": "Mushy peas",
+      "marks": []
+    },
+    {
+      "id": "alg-031",
+      "name": "Pea fritter",
+      "marks": [
+        2,
+        4,
+        13
+      ]
+    },
+    {
+      "id": "alg-032",
+      "name": "Pineapple fritter",
+      "marks": [
+        2,
+        4,
+        13
+      ]
+    },
+    {
+      "id": "alg-033",
+      "name": "Spam fritter",
+      "marks": [
+        2,
+        4,
+        13
+      ]
+    },
+    {
+      "id": "alg-034",
+      "name": "Onion Rings",
+      "marks": [
+        2
+      ]
+    },
+    {
+      "id": "alg-035",
+      "name": "Roll & Butter",
+      "marks": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "alg-036",
+      "name": "Drinks",
+      "marks": null,
+      "note": "Check each product label."
+    },
+    {
+      "id": "alg-037",
+      "name": "SqueezeMe Sauces, Bottled Vinegar & Ketchup",
+      "marks": null,
+      "note": "Please ask staff to check the product label for allergens before ordering."
+    },
+    {
+      "id": "alg-038",
+      "name": "Chicken Popcorn",
+      "marks": [
+        2
+      ]
+    }
+  ]
+}

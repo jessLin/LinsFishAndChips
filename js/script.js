@@ -1,22 +1,3 @@
-// Regular opening hours (minutes after midnight)
-const openingHours = {
-    Sun: [], Mon: [],
-    Tue: [[690, 840], [960, 1260]],
-    Wed: [[690, 840], [960, 1260]],
-    Thu: [[690, 840], [960, 1260]],
-    Fri: [[690, 840], [960, 1260]],
-    Sat: [[690, 840], [960, 1260]]
-};
-
-// Special dates override regular hours. An empty array means closed.
-const specialHours = {
-    "2026-12-24": { hours: [[690, 840], [960, 1140]], message: "Christmas Eve - Closing early" },
-    "2026-12-25": { hours: [], message: "Closed for Christmas Day" },
-    "2026-12-26": { hours: [], message: "Closed for Boxing Day" },
-    // New Year's Eve follows regular hours unless an override is added.
-    "2027-01-01": { hours: [], message: "Closed for New Year's Day" }
-};
-
 const ukFormatter = new Intl.DateTimeFormat("en-GB", {
     timeZone: "Europe/London", year: "numeric", month: "2-digit",
     day: "2-digit", weekday: "short", hour: "2-digit",
@@ -41,13 +22,21 @@ function getOpeningStatus(date = new Date()) {
     const special = specialHours[now.date];
     const sessions = special ? special.hours : openingHours[now.day];
     const notice = special ? special.message : "";
-    for (const [start, end] of sessions) {
-        if (now.minutes >= start && now.minutes < end) {
-            return { isOpen: true, title: "Open Now", message: `Closing today at ${formatTime(end)}`, notice };
+    for (const [index, [start, end]] of sessions.entries()) {
+        if (now.minutes >= end) continue;
+
+        const next = sessions[index + 1];
+        if (now.minutes >= start) {
+            const message = next
+                ? `Closing at ${formatTime(end)}\nReopening today from ${formatTime(next[0])} to ${formatTime(next[1])}`
+                : `Closing today at ${formatTime(end)}`;
+            return { isOpen: true, title: "Open Now", message, notice };
         }
-        if (now.minutes < start) {
-            return { isOpen: false, title: "Currently Closed", message: `Opening today at ${formatTime(start)}`, notice };
-        }
+
+        const action = index === 0 ? "Opening" : "Reopening";
+        let message = `${action} today from ${formatTime(start)} to ${formatTime(end)}`;
+        if (next) message += `\nAlso open from ${formatTime(next[0])} to ${formatTime(next[1])}`;
+        return { isOpen: false, title: "Currently Closed", message, notice };
     }
     // Advance calendar dates, not local clock hours, to handle UK daylight saving.
     const calendar = new Date(`${now.date}T00:00:00Z`);

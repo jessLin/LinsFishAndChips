@@ -1,0 +1,383 @@
+[
+  {
+    "id": "fish",
+    "products": [
+      {
+        "id": "prod-0001",
+        "name": "Medium Cod",
+        "pricePence": 810,
+        "allergenProfileId": "alg-001"
+      },
+      {
+        "id": "prod-0002",
+        "name": "Large Cod",
+        "pricePence": 1010,
+        "allergenProfileId": "alg-001"
+      },
+      {
+        "id": "prod-0003",
+        "name": "Medium Haddock",
+        "pricePence": 810,
+        "allergenProfileId": "alg-002"
+      },
+      {
+        "id": "prod-0004",
+        "name": "Large Haddock",
+        "pricePence": 1010,
+        "allergenProfileId": "alg-002"
+      },
+      {
+        "id": "prod-0005",
+        "name": "Plaice",
+        "pricePence": 810,
+        "allergenProfileId": "alg-003"
+      },
+      {
+        "id": "prod-0006",
+        "name": "Rock Eel",
+        "pricePence": 810,
+        "allergenProfileId": "alg-004"
+      },
+      {
+        "id": "prod-0007",
+        "name": "Scampi (10 pieces)",
+        "pricePence": 810,
+        "allergenProfileId": "alg-005"
+      }
+    ]
+  },
+  {
+    "id": "chips",
+    "products": [
+      {
+        "id": "prod-0008",
+        "name": "Small Chips",
+        "pricePence": 310,
+        "allergenProfileId": "alg-006"
+      },
+      {
+        "id": "prod-0009",
+        "name": "Medium Chips",
+        "pricePence": 380,
+        "allergenProfileId": "alg-006"
+      },
+      {
+        "id": "prod-0010",
+        "name": "Large Chips",
+        "pricePence": 440,
+        "allergenProfileId": "alg-006"
+      },
+      {
+        "id": "prod-0011",
+        "name": "Cone of Chips",
+        "pricePence": 260,
+        "allergenProfileId": "alg-006"
+      },
+      {
+        "id": "prod-0012",
+        "name": "Chips Butty",
+        "pricePence": 330,
+        "allergenProfileId": "alg-007"
+      }
+    ]
+  },
+  {
+    "id": "sausages",
+    "products": [
+      {
+        "id": "prod-0013",
+        "name": "Jumbo Sausage",
+        "pricePence": 260,
+        "allergenProfileId": "alg-009"
+      },
+      {
+        "id": "prod-0014",
+        "name": "Jumbo Batter Sausage",
+        "pricePence": 260,
+        "allergenProfileId": "alg-008"
+      },
+      {
+        "id": "prod-0015",
+        "name": "Saveloy",
+        "pricePence": 260,
+        "allergenProfileId": "alg-010"
+      }
+    ]
+  },
+  {
+    "id": "pies",
+    "products": [
+      {
+        "id": "prod-0016",
+        "name": "Steak & Kidney Pie",
+        "pricePence": 420,
+        "allergenProfileId": "alg-011"
+      },
+      {
+        "id": "prod-0017",
+        "name": "Chicken & Mushrooms Pie",
+        "pricePence": 420,
+        "allergenProfileId": "alg-012"
+      },
+      {
+        "id": "prod-0018",
+        "name": "Beef & Onion Pie",
+        "pricePence": 420,
+        "allergenProfileId": "alg-013"
+      }
+    ]
+  },
+  {
+    "id": "burgers",
+    "products": [
+      {
+        "id": "prod-0019",
+        "name": "¼ lb Burger",
+        "pricePence": 420,
+        "allergenProfileId": "alg-016"
+      },
+      {
+        "id": "prod-0020",
+        "name": "¼ lb Cheese Burger",
+        "pricePence": 440,
+        "allergenProfileId": "alg-017"
+      },
+      {
+        "id": "prod-0021",
+        "name": "½ lb Burger",
+        "pricePence": 540,
+        "allergenProfileId": "alg-018"
+      },
+      {
+        "id": "prod-0022",
+        "name": "½ lb Cheese Burger",
+        "pricePence": 560,
+        "allergenProfileId": "alg-019"
+      },
+      {
+        "id": "prod-0023",
+        "name": "Chicken Burger",
+        "pricePence": 480,
+        "allergenProfileId": "alg-015"
+      },
+      {
+        "id": "prod-0024",
+        "name": "Veggie Burger",
+        "pricePence": 450,
+        "allergenProfileId": "alg-014"
+      },
+      {
+        "id": "prod-0025",
+        "name": "Batter Burger",
+        "pricePence": 420,
+        "allergenProfileId": "alg-020"
+      }
+    ]
+  },
+  {
+    "id": "extras",
+    "products": [
+      {
+        "id": "prod-0026",
+        "name": "Pea Fritter",
+        "pricePence": 200,
+        "allergenProfileId": "alg-031"
+      },
+      {
+        "id": "prod-0027",
+        "name": "Mushy Peas",
+        "pricePence": 200,
+        "allergenProfileId": "alg-030"
+      },
+      {
+        "id": "prod-0028",
+        "name": "Fish Cake",
+        "pricePence": 200,
+        "allergenProfileId": "alg-029"
+      },
+      {
+        "id": "prod-0029",
+        "name": "Pineapple Fritter",
+        "pricePence": 200,
+        "allergenProfileId": "alg-032"
+      },
+      {
+        "id": "prod-0030",
+        "name": "Cod Roe",
+        "pricePence": 200,
+        "allergenProfileId": "alg-028"
+      },
+      {
+        "id": "prod-0031",
+        "name": "Cheese & Onion Savouries",
+        "pricePence": 200,
+        "allergenProfileId": "alg-025"
+      },
+      {
+        "id": "prod-0032",
+        "name": "Chicken Nuggets (7 pieces)",
+        "pricePence": 420,
+        "allergenProfileId": "alg-027"
+      },
+      {
+        "id": "prod-0057",
+        "name": "Chicken Popcorn",
+        "pricePence": 370,
+        "allergenProfileId": "alg-038"
+      },
+      {
+        "id": "prod-0033",
+        "name": "Onion Rings",
+        "pricePence": 320,
+        "allergenProfileId": "alg-034"
+      },
+      {
+        "id": "prod-0034",
+        "name": "Spam Fritter",
+        "pricePence": 290,
+        "allergenProfileId": "alg-033"
+      },
+      {
+        "id": "prod-0035",
+        "name": "Chicken Breast",
+        "pricePence": 750,
+        "allergenProfileId": "alg-026"
+      },
+      {
+        "id": "prod-0036",
+        "name": "Roll & Butter",
+        "pricePence": 90,
+        "allergenProfileId": "alg-035"
+      }
+    ]
+  },
+  {
+    "id": "pickles",
+    "products": [
+      {
+        "id": "prod-0038",
+        "name": "Pickled Gherkin",
+        "pricePence": 70,
+        "allergenProfileId": "alg-022"
+      },
+      {
+        "id": "prod-0039",
+        "name": "Pickled Egg",
+        "pricePence": 80,
+        "allergenProfileId": "alg-021"
+      },
+      {
+        "id": "prod-0040",
+        "name": "Pickled Onion",
+        "pricePence": 50,
+        "allergenProfileId": "alg-023"
+      }
+    ]
+  },
+  {
+    "id": "drinks",
+    "products": [
+      {
+        "id": "prod-0042",
+        "name": "Coke (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0043",
+        "name": "Diet Coke (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0044",
+        "name": "Apple Tango (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0045",
+        "name": "Orange Tango (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0046",
+        "name": "Rio Tropical (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0047",
+        "name": "Dr Pepper (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0048",
+        "name": "Vimto (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0049",
+        "name": "Sprite (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0050",
+        "name": "7UP (Can)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      },
+      {
+        "id": "prod-0051",
+        "name": "Water (Bottle)",
+        "pricePence": 140,
+        "allergenProfileId": "alg-036"
+      }
+    ]
+  },
+  {
+    "id": "sauces",
+    "products": [
+      {
+        "id": "prod-0037",
+        "name": "Curry Sauce",
+        "pricePence": 270,
+        "allergenProfileId": "alg-024"
+      },
+      {
+        "id": "prod-0052",
+        "name": "SqueezeMe Tomato Ketchup",
+        "pricePence": 40,
+        "allergenProfileId": "alg-037"
+      },
+      {
+        "id": "prod-0053",
+        "name": "SqueezeMe Mayo",
+        "pricePence": 40,
+        "allergenProfileId": "alg-037"
+      },
+      {
+        "id": "prod-0054",
+        "name": "SqueezeMe Tartare Sauce",
+        "pricePence": 40,
+        "allergenProfileId": "alg-037"
+      },
+      {
+        "id": "prod-0055",
+        "name": "Vinegar (Bottle)",
+        "pricePence": 200,
+        "allergenProfileId": "alg-037"
+      },
+      {
+        "id": "prod-0056",
+        "name": "Ketchup (Bottle)",
+        "pricePence": 280,
+        "allergenProfileId": "alg-037"
+      }
+    ]
+  }
+]

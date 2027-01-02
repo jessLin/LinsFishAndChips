@@ -1,0 +1,20 @@
+{
+  "openingHours": {
+    "Mon": [],
+    "Tue": [["11:30", "14:00"], ["16:00", "21:00"]],
+    "Wed": [["11:30", "14:00"], ["16:00", "21:00"]],
+    "Thu": [["11:30", "14:00"], ["16:00", "21:00"]],
+    "Fri": [["11:30", "14:00"], ["16:00", "21:00"]],
+    "Sat": [["11:30", "14:00"], ["16:00", "21:00"]],
+    "Sun": []
+  },
+  "specialHours": {
+    "2026-12-24": {
+      "hours": [["11:30", "14:00"], ["16:00", "19:00"]],
+      "message": "Christmas Eve - Closing early"
+    },
+    "2026-12-25": { "hours": [], "message": "Closed for Christmas Day" },
+    "2026-12-26": { "hours": [], "message": "Closed for Boxing Day" },
+    "2027-01-01": { "hours": [], "message": "Closed for New Year's Day" }
+  }
+}
